@@ -26,15 +26,15 @@ My research interests focus on **machine learning** and **data mining**, aiming 
 
 ## 🔍 Manuscript {#manuscripts}
 - **Qingyang Shu**, Jianmei Ren, Mengyuan Tong, Mingchang Cheng\*, Tiefeng Ma. Multi-view Positive–Unlabeled Learning with Semi-Supervised Clustering and Label Disambiguation. *IEEE Transactions on Knowledge and Data Engineering*, 2026. (Under Review)
-- **Qingyang Shu**, Jianmei Ren, Mingchang Cheng\*, Tiefeng Ma. Structure-Guided Incomplete Multi-View Clustering through Consistency–Complementarity Coordination. *IEEE Transactions on Multimedia*, 2026. (Under Review)
-- **Qingyang Shu**, Jianmei Ren, Aihua Han, Mingchang Cheng, Ling Zhou\*, Tiefeng Ma. Can Recidivism Risk Among Parolees Be Reliably Identified? — An Empirical Study Using Large Language Models and Positive-Unlabeled Learning. *Journal of Interpersonal Violence*, 2026. (Under Review)
-- Mengyuan Tong, **Qingyang Shu**, Tingjin Luo\*. DCR: Dual-Correction Confidence Refinement for Coupled Instance-Dependent Long-Tailed Partial-Label Learning. *AAAI*, 2026. (Under Review)
+- **Qingyang Shu**, Jianmei Ren, Mingchang Cheng\*, Tiefeng Ma. Structure-Guided Incomplete Multi-View Clustering through Consistency–Complementarity Coordination. *Pattern Recognition*, 2026. (Under Review)
+- **Qingyang Shu**, Jianmei Ren, Aihua Han, Mingchang Cheng, Ling Zhou\*, Tiefeng Ma. Can Recidivism Risk Among Parolees Be Reliably Identified? — An Empirical Study Using Large Language Models and Positive-Unlabeled Learning. (Manuscript in Preparation)
+- Mengyuan Tong, **Qingyang Shu**, Tingjin Luo\*. DCR: Dual-Correction Confidence Refinement for Coupled Instance-Dependent Long-Tailed Partial-Label Learning. (Manuscript in Preparation)
 - Jianmei Ren, **Qingyang Shu**, Mingchang Cheng, Tiefeng Ma\*. A Hierarchical Scale-Aware Method for Interpretable Signal Segmentation. (Manuscript in Preparation)
 - Jianmei Ren, Aihua Han\*, **Qingyang Shu**, Tiefeng Ma, Shuangzhe Liu. Quantifying Causal Responsibility under Unobserved Confounding via a Key-Segment-Based Method. (Manuscript in Preparation)
 
 ## 🎓 Education {#education}
-- 2025.09 - Present: School of Statistics and Data Science, Southwestern University of Finance and Economics, M.Ec. in Applied Statistics.
-- 2021.09 - 2025.06: School of Statistics and Data Science, Jiangxi University of Finance and Economics, B.Sc. in Applied Statistics.
+- 2025.09 - 2027.06: School of Statistics and Data Science, Southwestern University of Finance and Economics, M.Ec. in Applied Statistics.
+- 2021.09 - 2025.07: School of Statistics and Data Science, Jiangxi University of Finance and Economics, B.Sc. in Applied Statistics.
 
 ## 🏆 Honors & Awards {#honors-awards}
 - 2026.10: 💰 National Scholarship for Postgraduate Students
